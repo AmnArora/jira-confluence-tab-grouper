@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tab Grouper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-top">
+        <div class="logo">
+          <span class="logo-icon">⬡</span>
+          <span class="logo-text">Tab Grouper</span>
+        </div>
+        <span class="logo-sub">Jira &amp; Confluence</span>
+      </div>
+      <button class="btn-primary" id="groupBtn">
+        <span class="btn-icon">⊞</span>
+        Group All Tabs
+      </button>
+    </header>
+
+    <div class="content" id="content">
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">◫</div>
+        <p class="empty-title">No groups yet</p>
+        <p class="empty-desc">Open some Jira or Confluence tabs, then click <strong>Group All Tabs</strong>.</p>
+      </div>
+      <div class="groups-list" id="groupsList"></div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
